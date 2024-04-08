@@ -19,5 +19,5 @@ and **make sure it's correct and fits your mod's needs**.
 
 > [!IMPORTANT]
 > **Default settings**: the default settings, used by this generated JSON, will:
-> - Send a single copy of each item to all four mailboxes, and none directly to the host's inventory.
+> - Send a single copy of each item to all four possible mailboxes, and none directly to the host's inventory.
 > - Verify if an item exists in the player's inventory, mailboxes, and perform an internal ISF check using ModVars.
