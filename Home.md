@@ -8,7 +8,7 @@ The framework provides a JSON configuration example file for mod integration, wi
 ISF doesn't force mods into a mandatory dependency with the Script Extender. The configuration file will be picked up in case users have ISF installed, but will simply remain inert otherwise. Therefore, if your mod is designed to function without the Script Extender, integrating with the ISF will not change this.
 
 ## Console Commands
-`!isf_ship_all` will trigger shipment when requested (default is with gameplay start), `!isf_ship_all` true will skip checks.
+`!isf_ship_all` will trigger shipment when requested (default is with gameplay start), `!isf_ship_all true` will skip checks.
 
 `!isf_ship_mod <MOD_UUID>` will trigger shipments for the specified mod, and you can also skip checks.
 
