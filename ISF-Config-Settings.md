@@ -1,5 +1,3 @@
-## Item Shipment Framework Config Settings
-
 ### Quantity
 Here, you can specify the amount of the item which you would like to spawn in.
 
