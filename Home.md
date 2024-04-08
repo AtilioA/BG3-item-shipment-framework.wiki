@@ -33,7 +33,13 @@ This setting, and its associated keys, determine which of the four camp chests y
 If set to `True`, it will tell the ISF to spawn items directly into the host player's inventory. This is useful if your items are required to be inside this player's inventory, however we encourage authors to only use this setting if absolutely necessary, as spawning items directly into player inventories could quickly cause them to become cluttered.
 
 ### On
-Here, you can specify
+This section tells the ISF when to try to spawn your item into the game.
+
+If you would like to attempt to spawn in your item(s) as soon as the player loads into a save, set **SaveLoad** to `True`.
+
+If you would like to attempt to spawn in your item(s) as soon the player ends the day (when the game transitions from daytime to night, but before long resting), set **DayEnd** to `True`.
+
+#### Save
 ## Example Mods
 
 ### All Camp Clothes in the Camp Chest
