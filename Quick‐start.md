@@ -1,6 +1,6 @@
 ## Quickstart
 
-To get your mod up and running with ISF, you can drag and drop its main folder inside [this website](https://bg3-isf-config-generator.vercel.app/). This bespoke tool will parse the contents of the mod folder and generate an ISF configuration JSON file based on your mod's contents:
+To get your mod up and running with ISF, you can drag and drop its main folder inside our bespoke web tool that will parse the contents of the mod folder and generate an ISF configuration JSON file based on your mod's contents:
 
 1. **Drag and drop your mod folder onto [the website](https://bg3-isf-config-generator.vercel.app/)**. Alternatively, you can copy and paste it.
 2. **Click "Save ISF JSON"** to download the generated file.
