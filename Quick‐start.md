@@ -4,7 +4,7 @@ To get your mod up and running with ISF, you can drag and drop its main folder i
 
 1. **Drag and drop your mod folder onto [the website](https://bg3-isf-config-generator.vercel.app/)**. Alternatively, you can copy and paste it.
 2. **Click "Save ISF JSON"** to download the generated file.
-3. **Place the JSON file alongside your mod's meta.lsx**.
+3. **Place the JSON file alongside your mod's `meta.lsx` file**.
 
 **That's it!** With this tool, you can easily generate the necessary ISF configuration for your Baldur's Gate 3 mod. Now, **please, review the generated JSON file**
 and **make sure it's correct and fits your mod's needs**.
