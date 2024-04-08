@@ -1,5 +1,3 @@
-## Example Mods
-
 ### All Camp Clothes in the Camp Chest
 Single Container and UUID, the simplest possible ISF integration.
 
