@@ -11,13 +11,13 @@ and **make sure it's correct and fits your mod's needs**.
 
 ---
 
-> [!NOTE]
+> [!IMPORTANT]
 > **Items listed**: The generated JSON will include all the items in your mod that are not part of a treasure table other than the Tutorial Chest one.
 >
 > This means that, if you have an item Barbarian Clothes inside a treasure table T for a custom Chest container, the custom container will be included in the JSON, but the standalone item Barbarian Clothes will not.
 > This is because Barbarian Clothes is part of the treasure table T for your custom container, and including it in the JSON would ultimately produce duplicates. You can of course manually add it back to the JSON if you want to.
 
-> [!IMPORTANT]
-> **Default settings**: the default settings, used by this generated JSON, will:
+> [!NOTE]
+> **Default settings**: the default settings, also used by this generated JSON, will:
 > - Send a single copy of each item to all four possible mailboxes, and none directly to the host's inventory.
 > - Verify if an item exists in the player's party inventories, mailboxes, and perform an internal ISF check using ModVars.
