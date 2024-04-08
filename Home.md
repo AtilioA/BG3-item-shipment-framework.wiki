@@ -35,11 +35,12 @@ If set to `True`, it will tell the ISF to spawn items directly into the host pla
 ### On
 This section tells the ISF when to try to spawn your item into the game.
 
+#### SaveLoad
 If you would like to attempt to spawn in your item(s) as soon as the player loads into a save, set **SaveLoad** to `True`.
 
+#### DayEnd
 If you would like to attempt to spawn in your item(s) as soon the player ends the day (when the game transitions from daytime to night, but before long resting), set **DayEnd** to `True`.
 
-#### Save
 ## Example Mods
 
 ### All Camp Clothes in the Camp Chest
