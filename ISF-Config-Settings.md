@@ -1,3 +1,5 @@
+TODO (entire document): explain what are the defaults for each, when applicable
+
 # `Items`
 TODO
 
