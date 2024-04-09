@@ -1,4 +1,4 @@
-TODO (entire document): explain what are the defaults for each, when applicable
+TODO (entire document): explain what are the defaults for each option when applicable
 
 # `Items`
 TODO
