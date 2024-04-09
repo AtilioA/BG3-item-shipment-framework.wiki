@@ -2,7 +2,35 @@
 Single Container and UUID, the simplest possible ISF integration.
 
 ## Debug Book in the Host's Inventory
-uses host, spawns during the tutorial
+This mod spawns the Debug Book into the host's inventory as early as spawning in on the Nautiloid during the tutorial. It utilizes the **PlayerProgession** section of the config to do so. By setting **Act** to 0, it tells the ISF to spawn in the Debug Book during the tutorial.
+
+```jsonc
+{
+  "FileVersion": 1,
+  "Items": [
+    {
+      "TemplateUUID": "31ee023c-d151-40f6-917e-84066772783b", // UUID for the Debug Book.
+      "Send": {
+        "To": {
+          "CampChest": { // All camp chest spawning is disabled, as I do not want the Debug Book to spawn into them.
+            "Player1Chest": false,
+            "Player2Chest": false,
+            "Player3Chest": false,
+            "Player4Chest": false
+          },
+          "Host": true // The Debug Book will only spawn into the host's inventory.
+        },
+        "NotifyPlayer": false, // The player will not be notified when the Debug Book has been added to their inventory.
+        "Check": {
+          "PlayerProgression": {
+            "Act": 0 // The Debug Book will be spawned in during the Tutorial, while the player is on the Nautiloid in Avernus.
+          }
+        }
+      }
+    }
+  ]
+}
+```
 
 ## Infinite Supply Packs
 This mod spawns a Heavy Supply Pack in the host's inventory once the ISF recognizes that the player does not have any, **and** when the player chooses to end the day. It utilizes two main features of the ISF's Config file to do so. The **DayEnd**, and **FrameworkCheck** variables.
