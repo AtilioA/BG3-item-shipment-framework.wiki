@@ -2,7 +2,7 @@
 Single Container and UUID, the simplest possible ISF integration.
 
 ## Debug Book in the Host's Inventory
-This mod spawns the Debug Book into the host's inventory as early as spawning in on the Nautiloid during the tutorial. It utilizes the **PlayerProgession** section of the config to do so. By setting **Act** to **0**, it tells the ISF to spawn in the Debug Book during the tutorial.
+This mod spawns the Debug Book into the host's inventory as early as spawning in on the Nautiloid during the tutorial. It utilizes the `PlayerProgression` section of the config to do so. By setting `Act` to `0`, it tells the ISF to spawn in the Debug Book during the tutorial.
 
 ```jsonc
 {
@@ -33,11 +33,11 @@ This mod spawns the Debug Book into the host's inventory as early as spawning in
 ```
 
 ## Infinite Supply Packs
-This mod spawns a Heavy Supply Pack in the host's inventory once the ISF recognizes that the player does not have any, **and** when the player chooses to end the day. It utilizes two main features of the ISF's Config file to do so. The **DayEnd**, and **FrameworkCheck** variables.
+This mod spawns a Heavy Supply Pack in the host's inventory when the player chooses to end the day and ISF detects that the player does not have any. It utilizes two main features of the ISF's Config file to do so: the `DayEnd`, and `FrameworkCheck` variables.
 
-By setting **DayEnd** to `true`, it tells the framework to attempt to spawn in the Heavy Supply Pack after the player has ended the day (but before they have actually Long Rested).
+By setting `DayEnd` to `true`, it tells the framework to attempt to spawn in the Heavy Supply Pack after the player has ended the day (but before they have actually Long Rested).
 
-By setting **FrameworkCheck** to `false`, the mod tells the framework not to verify if the Heavy Supply Pack has been shipped before, which allows it to be spawned an infinite amount of times.
+By setting `FrameworkCheck` to `false`, the mod tells the framework not to verify if the Heavy Supply Pack has been shipped before, which allows it to be spawned an indefinite amount of times.
 
 ```jsonc
 {
@@ -56,7 +56,7 @@ By setting **FrameworkCheck** to `false`, the mod tells the framework not to ver
           "Host": true // Heavy Supply Packs will only spawn into the host's inventory.
         },
         "On": {
-          "DayEnd": true // The supplies will spawn in as soon the ISF recognizes that there are no Heavy Supply Packs in the player's inventory, and after the player has ended the day.
+          "DayEnd": true // The supplies will spawn in as soon the player has ended the day and ISF recognizes that there are no Heavy Supply Packs in the player's inventory.
         },
         "NotifyPlayer": false, // The player will not be notified when new supplies have been added to their inventory.
         "Check": {
