@@ -1,1 +1,1 @@
-[ISF Nexus Mods page](https://www.nexusmods.com/baldursgate3/mods/8295) | [Norbyte's Script Extender](https://github.com/Norbyte/bg3se)
+[ISF config generator](https://bg3-isf-config-generator.vercel.app/) | [ISF Nexus Mods page](https://www.nexusmods.com/baldursgate3/mods/8295) | [Norbyte's Script Extender](https://github.com/Norbyte/bg3se)
