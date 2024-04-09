@@ -41,3 +41,20 @@ By setting **FrameworkCheck** to `false`, the mod tells the framework not to ver
   ]
 }
 ```
+
+## Spawn multiple items with ISF
+This example showcases how you are able to spawn in multiple items using one ISF Config JSON.
+
+```jsonc
+{
+  "FileVersion": 1,
+  "Items": [
+    {
+      "TemplateUUID": "6d0d3206-50b5-48ed-af92-a146ed6b98f2" // Phalar Aluve UUID
+    },
+    {
+      "TemplateUUID": "44dedec0-df82-4ed3-b9ca-147bd830e312" // Sussur Greatsword UUID
+    }
+  ]
+}
+```
