@@ -10,9 +10,9 @@ ISF doesn't force mods into a mandatory dependency with the Script Extender. The
 
 ### Get hands-on with the Item Shipment Framework
 
-- **read the [quick-start guide](Quick‐start.md)** to speed up your mod integration using the bespoke ISF integration tool;
-- **learn about [example mods](Example-Mods.md)** to see different use cases for the framework;
-- **and review the [configuration settings](ISF-Config-Settings.md)** to customize the framework to your mod's needs.
+- **read the [quick-start guide](Quick‐start)** to speed up your mod integration using the bespoke ISF integration tool;
+- **learn about [example mods](Example-Mods)** to see different use cases for the framework;
+- **and review the [configuration settings](ISF-Config-Settings)** to customize the framework to your mod's needs.
 
 ## Console Commands
 
