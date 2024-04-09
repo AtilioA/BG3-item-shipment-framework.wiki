@@ -82,7 +82,7 @@ By setting `FrameworkCheck` to `false`, the mod tells the framework not to verif
 ```
 
 ## Spawn multiple items with ISF
-This example showcases how you are able to spawn in multiple items using one ISF Config JSON.
+This example showcases how you are able to spawn in multiple items using one ISF Config JSON that leverages the default configuration.
 
 ```jsonc
 {
