@@ -1,4 +1,4 @@
-## All Camp Clothes in the Camp Chest
+## [Camp Clothes in the Camp Chest](https://www.nexusmods.com/baldursgate3/mods/8637)
 Single Container and UUID, the simplest possible ISF integration.
 
 ```jsonc
@@ -12,7 +12,7 @@ Single Container and UUID, the simplest possible ISF integration.
 }
 ```
 
-## Debug Book in the Host's Inventory
+## [Debug Book in the Host's Inventory](https://www.nexusmods.com/baldursgate3/mods/8536)
 This mod spawns the Debug Book into the host's inventory as early as spawning in on the Nautiloid during the tutorial. It utilizes the `PlayerProgression` section of the config to do so. By setting `Act` to `0`, it tells the ISF to spawn in the Debug Book during the tutorial.
 
 ```jsonc
@@ -43,7 +43,7 @@ This mod spawns the Debug Book into the host's inventory as early as spawning in
 }
 ```
 
-## Infinite Supply Packs
+## [Infinite Supply Packs](https://www.nexusmods.com/baldursgate3/mods/8635)
 This mod spawns a Heavy Supply Pack in the host's inventory when the player chooses to end the day and ISF detects that the player does not have any. It utilizes two main features of the ISF's Config file to do so: the `DayEnd`, and `FrameworkCheck` variables.
 
 By setting `DayEnd` to `true`, it tells the framework to attempt to spawn in the Heavy Supply Pack after the player has ended the day (but before they have actually Long Rested).
