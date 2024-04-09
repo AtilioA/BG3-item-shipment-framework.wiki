@@ -5,7 +5,7 @@ Single Container and UUID, the simplest possible ISF integration.
 uses host, spawns during the tutorial
 
 ## Infinite Supply Packs
-This mod spawns a Heavy Supply Pack in the Host's inventory when the player ends the day, and the ISF recognizes the player has none. It utilizes two main features of the ISF's Config file to do so. The **DayEnd**, and **FrameworkCheck** variables.
+This mod spawns a Heavy Supply Pack in the Host's inventory both once the ISF recognizes the player has none, and the player chooses to end the day. It utilizes two main features of the ISF's Config file to do so. The **DayEnd**, and **FrameworkCheck** variables.
 
 By setting **DayEnd** to `true`, it tells the framework to attempt to spawn in the Heavy Supply Pack after the player has ended the day (but before they have actually Long Rested).
 
