@@ -2,7 +2,7 @@
 Single Container and UUID, the simplest possible ISF integration.
 
 ## Debug Book in the Host's Inventory
-This mod spawns the Debug Book into the host's inventory as early as spawning in on the Nautiloid during the tutorial. It utilizes the **PlayerProgession** section of the config to do so. By setting **Act** to 0, it tells the ISF to spawn in the Debug Book during the tutorial.
+This mod spawns the Debug Book into the host's inventory as early as spawning in on the Nautiloid during the tutorial. It utilizes the **PlayerProgession** section of the config to do so. By setting **Act** to **0**, it tells the ISF to spawn in the Debug Book during the tutorial.
 
 ```jsonc
 {
