@@ -1,13 +1,28 @@
 TODO (entire document): explain what are the defaults for each option when applicable
 
 # `Items`
-TODO
+This section contains the items which the Item Shipment Framework will spawn into the ISF Mailbox. You may specify one item, or multiple.
+
+```json
+"Items": [
+    {
+        "TemplateUUID": "..."
+    },
+    {
+        "TemplateUUID": "..."
+    }
+]
+```
 
 ## `TemplateUUID`
-TODO
+The `TemplateUUID`, also known as a "MapKey" in a RootTemplate file, is the Unique Identifier which tells the Item Shipment Framework what item or container to spawn into the game. Replace the three dots between quotes with your item's UUID/MapKey.
+
+```json
+"TemplateUUID": "..."
+```
 
 ## `Send`
-TODO (just a section introduction really)
+This section of the config allows you to configure settings, which determine how the ISF sends the item listed in `TemplateUUID`.
 
 ### `Quantity`
 Here, you can specify the amount of the item which you would like to spawn in.
