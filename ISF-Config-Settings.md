@@ -1,5 +1,3 @@
-TODO (entire document): explain what are the defaults for each option when applicable
-
 # `Items`
 This section contains the one, or multiple items which the Item Shipment Framework will spawn into the ISF Mailbox.
 
