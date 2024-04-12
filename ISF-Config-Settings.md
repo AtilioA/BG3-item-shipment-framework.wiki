@@ -37,12 +37,12 @@ This section features two main settings, **CampChest**, and **Host**. These sett
 ```jsonc
 "To": {
     "CampChest": {
-        "Player1Chest": true, // Default is "True" | Orange chest (Host in single-player, or the first player in multi-player)
-        "Player2Chest": true, // Default is "True" | Green chest (Second player in multi-player)
-        "Player3Chest": true, // Default is "True" | Pink chest (Third player in multi-player)
-        "Player4Chest": true // Default is "True" | Blue chest (Fourth player in multi-player)
+        "Player1Chest": true, // Default is "true" | Orange chest (Host in single-player, or the first player in multi-player)
+        "Player2Chest": true, // Default is "true" | Green chest (Second player in multi-player)
+        "Player3Chest": true, // Default is "true" | Pink chest (Third player in multi-player)
+        "Player4Chest": true // Default is "true" | Blue chest (Fourth player in multi-player)
     },
-    "Host": false // Default is "False"
+    "Host": false // Default is "false"
 }
 ```
 
@@ -61,8 +61,8 @@ This section tells the ISF when to try to spawn your item(s) into the game.
 
 ```jsonc
 "On": {
-    "SaveLoad": true, // Default is "True"
-    "DayEnd": false // Default is "False"
+    "SaveLoad": true, // Default is "true"
+    "DayEnd": false // Default is "false"
 }
 ```
 
@@ -77,7 +77,7 @@ This setting attempts to spawn the item(s) in once the "Long Rest", or "End Day"
 If you want the player to receive a notification when your item is spawned into their inventory, set this variable to `true`.
 
 ```jsonc
-"NotifyPlayer": true // Default is "True"
+"NotifyPlayer": true // Default is "true"
 ```
 
 When set to `true`, the ISF will ping the camp chest, show an on-screen notification telling the player that an item has been added to their mailbox, and play a ping notification sound.
@@ -89,16 +89,16 @@ This section tells ISF whether to check if the item is currently inside the camp
 ```jsonc
 "ItemExistence": {
     "CampChest": {
-        "Player1Chest": true, // Default is "True" | Orange chest (Host in single-player, or the first player in multi-player)
-        "Player2Chest": true, // Default is "True" | Green chest (Second player in multi-player)
-        "Player3Chest": true, // Default is "True" | Pink chest (Third player in multi-player)
-        "Player4Chest": true // Default is "True" | Blue chest (Fourth player in multi-player)
+        "Player1Chest": true, // Default is "true" | Orange chest (Host in single-player, or the first player in multi-player)
+        "Player2Chest": true, // Default is "true" | Green chest (Second player in multi-player)
+        "Player3Chest": true, // Default is "true" | Pink chest (Third player in multi-player)
+        "Player4Chest": true // Default is "true" | Blue chest (Fourth player in multi-player)
     },
     "PartyMembers": {
-        "ActiveParty": true, // Default is "True"
-        "AtCamp": true // Default is "True"
+        "ActiveParty": true, // Default is "true"
+        "AtCamp": true // Default is "true"
     },
-    "FrameworkCheck": true // Default is "True"
+    "FrameworkCheck": true // Default is "true"
 }
 ```
 
