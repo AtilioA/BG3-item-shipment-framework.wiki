@@ -3,7 +3,7 @@ TODO (entire document): explain what are the defaults for each option when appli
 # `Items`
 This section contains the one, or multiple items which the Item Shipment Framework will spawn into the ISF Mailbox.
 
-```json
+```jsonc
 "Items": [
     {
         "TemplateUUID": "..."
@@ -17,7 +17,7 @@ This section contains the one, or multiple items which the Item Shipment Framewo
 ## `TemplateUUID`
 The `TemplateUUID`, also known as a "MapKey" in a RootTemplate file, is the Unique Identifier which tells the Item Shipment Framework what item or container to spawn into the game. Replace the three dots between quotes with your item's UUID/MapKey.
 
-```json
+```jsonc
 "TemplateUUID": "..."
 ```
 
@@ -27,8 +27,8 @@ This section of the config allows you to configure settings, which determine how
 ### `Quantity`
 Here, you can specify the amount of the item which you would like to spawn in.
 
-```json
-"Quantity": 1
+```jsonc
+"Quantity": 1 // Default is "1"
 ```
 
 ### `To`
@@ -37,12 +37,12 @@ This section features two main settings, **CampChest**, and **Host**. These sett
 ```jsonc
 "To": {
     "CampChest": {
-        "Player1Chest": true, // Orange chest (Host in single-player, or the first player in multi-player)
-        "Player2Chest": true, // Green chest (Second player in multi-player)
-        "Player3Chest": true, // Pink chest (Third player in multi-player)
-        "Player4Chest": true // Blue chest (Fourth player in multi-player)
+        "Player1Chest": true, // Default is "True" | Orange chest (Host in single-player, or the first player in multi-player)
+        "Player2Chest": true, // Default is "True" | Green chest (Second player in multi-player)
+        "Player3Chest": true, // Default is "True" | Pink chest (Third player in multi-player)
+        "Player4Chest": true // Default is "True" | Blue chest (Fourth player in multi-player)
     },
-    "Host": false
+    "Host": false // Default is "False"
 }
 ```
 
@@ -59,10 +59,10 @@ This is useful if your items are required to be inside this player's inventory, 
 ### `On`
 This section tells the ISF when to try to spawn your item(s) into the game.
 
-```json
+```jsonc
 "On": {
-    "SaveLoad": true,
-    "DayEnd": false
+    "SaveLoad": true, // Default is "True"
+    "DayEnd": false // Default is "False"
 }
 ```
 
@@ -76,8 +76,8 @@ This setting attempts to spawn the item(s) in once the "Long Rest", or "End Day"
 ### `NotifyPlayer`
 If you want the player to receive a notification when your item is spawned into their inventory, set this variable to `true`.
 
-```json
-"NotifyPlayer": true
+```jsonc
+"NotifyPlayer": true // Default is "True"
 ```
 
 When set to `true`, the ISF will ping the camp chest, show an on-screen notification telling the player that an item has been added to their mailbox, and play a ping notification sound.
@@ -89,16 +89,16 @@ This section tells ISF whether to check if the item is currently inside the camp
 ```jsonc
 "ItemExistence": {
     "CampChest": {
-        "Player1Chest": true, // Orange chest (Host in single-player, or the first player in multi-player)
-        "Player2Chest": true, // Green chest (Second player in multi-player)
-        "Player3Chest": true, // Pink chest (Third player in multi-player)
-        "Player4Chest": true // Blue chest (Fourth player in multi-player)
+        "Player1Chest": true, // Default is "True" | Orange chest (Host in single-player, or the first player in multi-player)
+        "Player2Chest": true, // Default is "True" | Green chest (Second player in multi-player)
+        "Player3Chest": true, // Default is "True" | Pink chest (Third player in multi-player)
+        "Player4Chest": true // Default is "True" | Blue chest (Fourth player in multi-player)
     },
     "PartyMembers": {
-        "ActiveParty": true,
-        "AtCamp": true
+        "ActiveParty": true, // Default is "True"
+        "AtCamp": true // Default is "True"
     },
-    "FrameworkCheck": true 
+    "FrameworkCheck": true // Default is "True"
 }
 ```
 
@@ -120,10 +120,10 @@ If this variable is set to `false`, then the ISF will not check if your item has
 ### `PlayerProgression`
 UNIMPLEMENTED: This section will be used in the future to check if the player has reached a certain level or act in the game before spawning your item.
 
-```json
+```jsonc
 "PlayerProgression": {
-    "Level": 1,
-    "Act": 1
+    "Level": 1, // Default is "1"
+    "Act": 1 // Default is "1"
 }
 ```
 
