@@ -14,8 +14,7 @@ and **make sure it's correct and fits your mod's needs**.
 > [!IMPORTANT]
 > **Items listed**: The generated JSON will include all the items in your mod that are not part of a vanilla treasure table like the Tutorial Chest one or the ones used by vendors.
 >
-> This means that, if you have an item Barbarian Clothes inside a custom treasure table T for a custom Chest container, the custom container will be included in the JSON, but the standalone item Barbarian Clothes will not.
-> This is because Barbarian Clothes is part of the custom treasure table T for your custom container in your mod, and including it in the JSON would ultimately produce duplicates (since the chest will already contain a copy of the armor). You can of course manually add it back to the JSON if you want to.
+> This means that, for example, if your mod includes an item 'Barbarian Clothes' placed within a custom treasure table 'T' in a custom Chest container, the JSON will by default list the custom container, not the standalone 'Barbarian Clothes' item. This approach prevents duplicates because the chest itself will already contain the 'Barbarian Clothes.' You can of course manually add it back to the JSON if you want to by checking them back in within the ignored templates section.
 
 > [!NOTE]
 > **Default settings**: the default settings, also used by this generated JSON, will:
