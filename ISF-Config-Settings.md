@@ -116,7 +116,7 @@ If this variable is set to `false`, then the ISF will not check if your item has
 
 
 ### `PlayerProgression`
-UNIMPLEMENTED: This section will be used in the future to check if the player has reached a certain level or act in the game before spawning your item.
+This section will be used in the future to check if the player has reached a certain level or act in the game before spawning your item.
 
 ```jsonc
 "PlayerProgression": {
@@ -126,7 +126,11 @@ UNIMPLEMENTED: This section will be used in the future to check if the player ha
 ```
 
 ##### `Level`
+This setting is unimplemented.
+
 If you want to check if the player has reached a certain level in the game before spawning your item, set this variable to the level you want to check for.
 
 ##### `Act`
 If you want to check if the player has reached a certain act in the game before spawning your item, set this variable to the act number you want to check for.
+
+Only `0`, and `1` work currently.
