@@ -126,8 +126,6 @@ This section is used to check if the player has reached a certain level or act i
 ```
 
 ##### `Level`
-This setting is still unimplemented.
-
 If you want to check if the player has reached a certain level in the game before spawning your item, set this variable to the level you want to check for.
 
 ##### `Act`
