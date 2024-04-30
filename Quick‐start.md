@@ -9,6 +9,8 @@ To get your mod up and running with ISF, you can drag and drop its main folder i
 **That's it!** With this tool, you can easily generate the necessary ISF configuration for your Baldur's Gate 3 mod. Now, **please, review the generated JSON file**
 and **make sure it's correct and fits your mod's needs**.
 
+For further customization of the generated JSON file, you may consult the [ISF Wiki's Config Settings](https://github.com/AtilioA/BG3-item-shipment-framework/wiki/ISF-Config-Settings) page, as it will teach you what each setting does, and how they could be used for your mod.
+
 ---
 
 > [!IMPORTANT]
